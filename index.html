@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bill Llonard Resurreccion, MEP-IE, RChE | Academic & Research Portfolio</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <style>
+    :root {
+      --white: #FFFFFF;
+      --bg-light: #F8FAFC;
+      --royal-blue: #1E3A8A;     /* Deep Royal Blue */
+      --royal-blue-accent: #2563EB;
+      --leaf-green: #2E7D32;     /* Vibrant Leaf Green */
+      --leaf-green-light: #E8F5E9;
+      --accent-gold: #D4AF37;    /* Royal Gold */
+      --text-dark: #0F172A;
+      --text-muted: #64748B;
+      --border: #E2E8F0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+
+    body {
+      background-color: var(--bg-light);
+      color: var(--text-dark);
+      overflow-x: hidden;
+    }
+
+    /* Header Nav */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 70px;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      border-bottom: 3px solid var(--leaf-green);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 2rem;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(30, 58, 138, 0.08);
+    }
+
+    .brand h1 {
+      font-size: 1.02rem;
+      color: var(--royal-blue);
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand p {
+      font-size: 0.72rem;
+      color: var(--leaf-green);
+      font-weight: 700;
+      letter-spacing: 0.5px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 0.8rem;
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--royal-blue);
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--royal-blue);
+      color: var(--white);
+    }
+
+    /* Hero Banner */
+    .hero-banner {
+      margin-top: 70px;
+      background: linear-gradient(135deg, var(--royal-blue) 0%, #1E40AF 50%, var(--leaf-green) 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 2.2rem 1rem;
+      border-bottom: 3px solid var(--accent-gold);
+    }
+
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 50%;
+      border: 4px solid var(--white);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+      margin: 0 auto 1rem;
+      display: block;
+      background: var(--white);
+    }
+
+    .hero-banner h2 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+    }
+
+    .hero-banner p {
+      font-size: 0.95rem;
+      color: #E2E8F0;
+      max-width: 880px;
+      margin: 0.5rem auto 0;
+      line-height: 1.5;
+    }
+
+    /* Institutional Logos Bar */
+    .logos-bar {
+      background: var(--white);
+      padding: 0.8rem 2rem;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .logo-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 0.4rem 0.8rem;
+      border-radius: 8px;
+      background: var(--bg-light);
+      border: 1px solid var(--border);
+      transition: all 0.2s ease;
+    }
+
+    .logo-item:hover {
+      border-color: var(--leaf-green);
+      transform: translateY(-2px);
+    }
+
+    .logo-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--royal-blue);
+      color: var(--accent-gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+    }
+
+    /* Main Container Layout */
+    .portfolio-container {
+      display: flex;
+      position: relative;
+    }
+
+    /* LEFT SIDE: Vertical Point / Node Navigation (Top to Bottom) */
+    .node-side-wrapper {
+      position: fixed;
+      top: 150px;
+      left: 2rem;
+      width: 30%;
+      height: calc(100vh - 160px);
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      z-index: 100;
+      pointer-events: auto;
+    }
+
+    .node-timeline {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 1.6rem;
+      padding-left: 15px;
+      width: 100%;
+    }
+
+    /* Vertical Connecting Line */
+    .node-line {
+      position: absolute;
+      top: 15px;
+      bottom: 15px;
+      left: 26px;
+      width: 4px;
+      background: #CBD5E1;
+      z-index: 1;
+      border-radius: 2px;
+    }
+
+    .node-item {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      cursor: pointer;
+      z-index: 2;
+      transform-origin: left center;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .node-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: 3px solid var(--white);
+      box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+      flex-shrink: 0;
+      transition: all 0.4s ease;
+    }
+
+    .node-label {
+      display: inline-block;
+      font-weight: 800;
+      font-size: 0.73rem;
+      color: var(--white);
+      padding: 0.45rem 0.85rem;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+      white-space: nowrap;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* ZOOM MORE EFFECT: Amplified Zoom on Active Node */
+    .node-item.active {
+      transform: scale(1.52); /* Zoomed significantly */
+      z-index: 10;
+    }
+
+    .node-item.active .node-dot {
+      box-shadow: 0 0 18px rgba(212, 175, 55, 0.9), 0 0 8px rgba(0,0,0,0.3);
+      outline: 2px solid var(--accent-gold);
+    }
+
+    .node-item.active .node-label {
+      box-shadow: 0 0 25px rgba(0,0,0,0.25);
+      border: 1.5px solid var(--accent-gold);
+    }
+
+    /* RIGHT SIDE: Scroll Content */
+    .content-side-wrapper {
+      margin-left: 33%;
+      width: 67%;
+      padding: 2rem 3rem 2rem 1rem;
+    }
+
+    .section-block {
+      min-height: calc(100vh - 170px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem 0;
+      opacity: 0.35;
+      transform: scale(0.96);
+      transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .section-block.active {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .content-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-left: 6px solid var(--royal-blue);
+      border-radius: 14px;
+      padding: 2.2rem;
+      width: 100%;
+      max-width: 720px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+    }
+
+    .section-block.active .content-card {
+      border-left-color: var(--leaf-green);
+      box-shadow: 0 15px 35px rgba(30, 58, 138, 0.12);
+    }
+
+    .card-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--leaf-green-light);
+      color: var(--leaf-green);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 0.3rem 0.75rem;
+      border-radius: 4px;
+      margin-bottom: 0.8rem;
+      text-transform: uppercase;
+      border: 1px solid #C8E6C9;
+    }
+
+    .content-card h2 {
+      font-size: 1.4rem;
+      color: var(--royal-blue);
+      margin-bottom: 0.2rem;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .content-card h4 {
+      font-size: 0.95rem;
+      color: var(--leaf-green);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .card-image {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 1.2rem;
+      border: 1px solid var(--border);
+    }
+
+    .card-body p {
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+    }
+
+    .pub-item {
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--royal-blue);
+      padding: 0.9rem;
+      border-radius: 6px;
+      margin-bottom: 0.8rem;
+    }
+
+    .pub-item h5 {
+      font-size: 0.88rem;
+      color: var(--royal-blue);
+      margin-bottom: 0.3rem;
+      line-height: 1.4;
+    }
+
+    .pub-item p {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      margin-bottom: 0.4rem;
+    }
+
+    .pub-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: var(--royal-blue-accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .pub-link:hover {
+      text-decoration: underline;
+    }
+
+    .card-list {
+      list-style: none;
+    }
+
+    .card-list li {
+      font-size: 0.88rem;
+      line-height: 1.5;
+      color: #334155;
+      margin-bottom: 0.6rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .card-list li i {
+      color: var(--leaf-green);
+      margin-top: 3px;
+    }
+
+    .tag-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 1.2rem;
+    }
+
+    .tag {
+      background: #F1F5F9;
+      color: var(--royal-blue);
+      font-size: 0.75rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 4px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+    }
+
+    /* UN SDG 17 Colored Bricks Line & Interactive Display */
+    .sdg-section {
+      background: var(--white);
+      padding: 2rem 2rem 2.5rem;
+      border-top: 2px solid var(--border);
+      text-align: center;
+    }
+
+    .sdg-display-box {
+      margin: 0 auto 1.2rem auto;
+      max-width: 600px;
+      padding: 0.75rem 1rem;
+      border-radius: 8px;
+      background: #F8FAFC;
+      border: 2px solid var(--royal-blue);
+      color: var(--royal-blue);
+      font-weight: 800;
+      font-size: 0.95rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      transition: all 0.2s ease;
+    }
+
+    .sdg-brick-row {
+      display: flex;
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      height: 42px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    }
+
+    .sdg-brick {
+      flex: 1;
+      height: 100%;
+      cursor: pointer;
+      transition: flex 0.3s ease, transform 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 800;
+      font-size: 0.8rem;
+      position: relative;
+    }
+
+    .sdg-brick:hover {
+      flex: 2.5;
+      transform: scaleY(1.12);
+      z-index: 5;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--royal-blue);
+      color: #E2E8F0;
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.85rem;
+      border-top: 3px solid var(--accent-gold);
+    }
+
+    footer a {
+      color: var(--accent-gold);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    @media (max-width: 960px) {
+      .node-side-wrapper {
+        display: none;
+      }
+      .content-side-wrapper {
+        margin-left: 0;
+        width: 100%;
+        padding: 1rem;
+      }
+    }
+  
+    .profile-photo.profile-photo-error {
+      opacity: 0.45;
+      filter: grayscale(1);
+    }
+  
+/* ===== RESPONSIVE LAYOUT ===== */
+html, body { max-width:100%; overflow-x:hidden; }
+img { max-width:100%; }
+
+@media (max-width:1200px) {
+  header { padding:0 1.25rem; }
+  .brand h1 { font-size:.92rem; }
+  .brand p { font-size:.66rem; }
+  .nav-links { gap:.45rem; }
+  .nav-btn { padding:.4rem .65rem; font-size:.76rem; }
+  .node-side-wrapper { left:1rem; width:28%; }
+  .content-side-wrapper { margin-left:31%; width:69%; padding-right:1.5rem; }
+  .node-item.active { transform:scale(1.25); }
+}
+
+@media (max-width:960px) {
+  header {
+    position:sticky; top:0; height:auto; min-height:70px;
+    padding:.8rem 1rem; gap:.7rem;
+  }
+  .brand { min-width:0; flex:1 1 auto; }
+  .brand h1 { font-size:.9rem; line-height:1.2; white-space:normal; }
+  .brand p { font-size:.62rem; line-height:1.25; }
+  .nav-links {
+    flex:0 0 auto; overflow-x:auto; max-width:48%; padding-bottom:2px;
+  }
+  .nav-btn { white-space:nowrap; }
+  .hero-banner { margin-top:0; padding:2rem 1rem; }
+  .hero-banner h2 { font-size:1.45rem; }
+  .hero-banner p { font-size:.88rem; max-width:720px; }
+  .node-side-wrapper { display:none; }
+  .content-side-wrapper { margin-left:0; width:100%; padding:1rem; }
+  .section-block {
+    min-height:auto; padding:1rem 0 2rem;
+    opacity:1; transform:none;
+  }
+  .section-block.active { transform:none; }
+  .content-card { max-width:900px; padding:1.75rem; }
+}
+
+@media (max-width:640px) {
+  header { display:block; padding:.85rem .9rem; }
+  .brand { width:100%; text-align:center; }
+  .brand h1 { display:block; font-size:.95rem; line-height:1.25; }
+  .brand h1 i { display:none; }
+  .brand p { margin-top:.25rem; font-size:.58rem; letter-spacing:.35px; }
+  .nav-links {
+    display:flex; justify-content:flex-start; width:100%; max-width:none;
+    margin-top:.7rem; gap:.45rem; overflow-x:auto;
+    -webkit-overflow-scrolling:touch; scrollbar-width:none;
+  }
+  .nav-links::-webkit-scrollbar { display:none; }
+  .nav-btn { flex:0 0 auto; font-size:.72rem; padding:.42rem .62rem; }
+  .hero-banner { padding:1.5rem .9rem 1.7rem; }
+  .profile-photo { width:118px; height:118px; margin-bottom:.8rem; }
+  .hero-banner h2 { font-size:1.25rem; line-height:1.25; }
+  .hero-banner p { font-size:.82rem; line-height:1.5; }
+  .logos-bar { padding:.65rem .75rem; gap:.45rem; }
+  .logo-item {
+    width:100%; justify-content:center; font-size:.72rem;
+    padding:.4rem .55rem; text-align:center;
+  }
+  .logo-icon { width:26px; height:26px; flex:0 0 26px; font-size:.72rem; }
+  .content-side-wrapper { padding:.65rem; }
+  .section-block { padding:.45rem 0 1.1rem; }
+  .content-card { border-left-width:4px; border-radius:10px; padding:1.15rem; }
+  .card-badge { font-size:.66rem; padding:.28rem .55rem; margin-bottom:.65rem; }
+  .content-card h2 { font-size:1.15rem; line-height:1.3; gap:7px; }
+  .content-card h4 { font-size:.78rem; line-height:1.35; margin-bottom:.8rem; }
+  .card-image { height:150px; margin-bottom:.9rem; }
+  .card-body p { font-size:.82rem; line-height:1.55; margin-bottom:.8rem; }
+  .card-list li { font-size:.79rem; line-height:1.45; gap:7px; margin-bottom:.5rem; }
+  .pub-item { padding:.72rem; margin-bottom:.6rem; }
+  .pub-item h5 { font-size:.79rem; line-height:1.35; }
+  .pub-item p { font-size:.72rem; line-height:1.45; }
+  .tag-container { gap:5px; margin-top:.9rem; }
+  .tag { font-size:.66rem; padding:.22rem .5rem; }
+  .sdg-section { padding:1.2rem .65rem 1.6rem; overflow:hidden; }
+  .sdg-display-box { font-size:.76rem; line-height:1.35; padding:.65rem .7rem; }
+  .sdg-brick-row {
+    max-width:none; height:36px; overflow-x:auto; overflow-y:hidden;
+    justify-content:flex-start; border-radius:6px;
+  }
+  .sdg-brick { flex:0 0 44px; min-width:44px; font-size:.7rem; }
+  .sdg-brick:hover { flex:0 0 52px; }
+  footer { padding:1.1rem .8rem; font-size:.72rem; line-height:1.45; }
+}
+
+@media (max-width:380px) {
+  .brand h1 { font-size:.86rem; }
+  .nav-btn { font-size:.66rem; }
+  .hero-banner h2 { font-size:1.12rem; }
+  .content-card { padding:1rem; }
+  .content-card h2 { font-size:1.05rem; }
+  .card-image { height:130px; }
+}
+
+  
+    /* Research Interests + Community Projects */
+    .research-table{width:100%;border-collapse:collapse;margin:1rem 0 1.2rem;}
+    .research-table td{border:0;padding:.7rem .2rem;vertical-align:top;font-size:.86rem;line-height:1.5;color:#334155;}
+    .research-table td:first-child{width:32%;color:var(--royal-blue);padding-right:1rem;}
+    .community-project{display:grid;grid-template-columns:180px 1fr;gap:1rem;padding:1rem 0;border-bottom:1px solid var(--border);}
+    .community-project .card-image{height:135px;margin:0;}
+    .community-project h3{color:var(--royal-blue);font-size:1.05rem;margin:.15rem 0 .25rem;}
+    .community-project p{margin-bottom:.55rem;}
+    .project-number{display:inline-block;color:var(--leaf-green);font-size:.7rem;font-weight:800;letter-spacing:1px;}
+    .engage-us{margin:.2rem 0 1rem!important;}
+    .engage-us a{display:inline-flex;align-items:center;gap:7px;color:var(--royal-blue);text-decoration:none;font-weight:800;font-size:.8rem;}
+    .engage-cta{margin-top:1rem;}
+    .engage-cta a{display:flex;align-items:center;gap:.8rem;padding:1rem;background:var(--leaf-green-light);border:1px solid #C8E6C9;border-radius:8px;color:var(--royal-blue);text-decoration:none;}
+    .engage-cta span{flex:1;display:flex;flex-direction:column;gap:2px;}
+    .engage-cta small{color:var(--text-muted);font-size:.75rem;}
+    @media(max-width:640px){
+      .research-table td{display:block;width:100%!important;padding:.25rem 0;}
+      .research-table tr{display:block;padding:.55rem 0;border-bottom:1px solid var(--border);}
+      .community-project{display:block;}
+      .community-project .card-image{height:160px;margin-bottom:.75rem;}
+    }
+
+  
+    /* Borderless Research Direction Table */
+    .research-direction-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 0;
+      margin: 1rem 0 1.1rem;
+    }
+    .research-direction-table td,
+    .research-direction-table tr {
+      border: 0 !important;
+    }
+    .research-direction-table td {
+      padding: 0.72rem 0.25rem;
+      vertical-align: top;
+      font-size: 0.84rem;
+      line-height: 1.55;
+    }
+    .research-direction-table td:first-child {
+      width: 31%;
+      padding-right: 1.1rem;
+      color: var(--royal-blue);
+      font-weight: 700;
+    }
+    @media (max-width: 640px) {
+      .research-direction-table td {
+        display: block;
+        width: 100% !important;
+        padding: 0.15rem 0;
+      }
+      .research-direction-table tr {
+        display: block;
+        padding: 0.6rem 0;
+      }
+      .research-direction-table td:first-child {
+        padding-right: 0;
+        margin-bottom: 0.15rem;
+      }
+    }
+
+  
+    /* Community project photos: preserve faces / upper-body framing */
+    .community-project .card-image {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    @media (max-width: 640px) {
+      .community-project .card-image {
+        height: 210px;
+        object-position: center top;
+      }
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">
+      <h1><i class="fa-solid fa-leaf"></i> Bill Llonard Resurreccion, MEP-IE, RChE</h1>
+      <p>RESEARCHER IN ENVIRONMENTAL ENGINEERING & SUSTAINABLE SYSTEMS</p>
+    </div>
+    <nav class="nav-links">
+      <a class="nav-btn" href="https://www.linkedin.com/in/bill-llonard-resurreccion-125b95176/" target="_blank">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+      <a class="nav-btn" href="https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AO4B3jshhFR-g14BsOZHk6CBB2-OjCtFKWZr6AoKpqiaxTAQ9PEK9k6KKOv7jdEWW1yFEkY1KF0ACN_Ik5Wn3w&user=jHFo9mMAAAAJ" target="_blank">
+        <i class="fa-solid fa-graduation-cap"></i> Google Scholar
+      </a>
+      <a class="nav-btn" href="https://orcid.org/my-orcid?orcid=0009-0004-7104-2918" target="_blank">
+        <i class="fa-solid fa-id-badge"></i> ORCID
+      </a>
+      <a class="nav-btn" href="mailto:resurreccion948@gmail.com">
+        <i class="fa-solid fa-envelope"></i> Email
+      </a>
+    </nav>
+  </header>
+
+  <section class="hero-banner">
+    <img class="profile-photo" src="https://drive.google.com/thumbnail?id=15Y0Nt7Ta3sXbswrRjv4EoIZu63eFoaOn&sz=w1200" alt="Professional portrait of Bill Llonard Resurreccion">
+      <h2>Environmental Engineering & Sustainable Systems</h2>
+    <p>Integrating green supply chain optimization, municipal wastewater nano-zeolite frameworks, Geographic Information Systems spatial intelligence, and Artificial Intelligence-assisted engineering decision models.</p>
+  </section>
+
+  <section class="logos-bar">
+    <div class="logo-item">
+      <div class="logo-icon"><i class="fa-solid fa-university"></i></div>
+      <span>Saint Louis University, Baguio City</span>
+    </div>
+    <div class="logo-item">
+      <div class="logo-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+      <span>Mapúa University</span>
+    </div>
+    <a class="logo-item" href="https://www.unitynonprofit.org" target="_blank">
+      <div class="logo-icon"><i class="fa-solid fa-hands-holding-circle"></i></div>
+      <span>Unity in the Community Nonprofit (www.unitynonprofit.org)</span>
+    </a>
+  </section>
+
+  <div class="portfolio-container">
+
+    <div class="node-side-wrapper">
+      <div class="node-timeline" id="nodeTimeline">
+        <div class="node-line"></div>
+        </div>
+    </div>
+
+    <main class="content-side-wrapper">
+
+      <section class="section-block active" data-index="0">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-graduation-cap"></i> 2018 – 2022</span>
+          <h2><i class="fa-solid fa-atom"></i> Chemical Engineering Foundation</h2>
+          <h4>Saint Louis University, Baguio City</h4>
+          <img class="card-image" src="https://drive.google.com/thumbnail?id=1jvOC2S7hcpn0V5CE5YgaTE_eMIkPiboN&sz=w1200" alt="Saint Louis University Chemical Engineering">
+          <div class="card-body">
+            <p>Earned a Bachelor of Science in Chemical Engineering, mastering process control, fluid systems, electrochemistry, and thermodynamics.</p>
+            <ul class="card-list">
+              <li><i class="fa-solid fa-circle-check"></i> Registered Chemical Engineer (Philippines)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Dean's List Academic Awardee (2018–2022)</li>
+              <li><i class="fa-solid fa-circle-check"></i> Ten Most Outstanding Kabataang Cauayeno (2018, 2022)</li>
+            </ul>
+            <div class="tag-container">
+              <span class="tag">Process Engineering</span>
+              <span class="tag">Electrochemistry</span>
+              <span class="tag">Thermodynamics</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" data-index="1">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-hands-holding-circle"></i> 2022 – 2026</span>
+          <h2><i class="fa-solid fa-hand-holding-heart"></i> Operations Manager</h2>
+          <h4>Unity in the Community Nonprofit</h4>
+          <img class="card-image" src="https://drive.google.com/thumbnail?id=1UmU4Iz4wRcT6TDDcfHsUiselFbMP7Lce&sz=w1200" alt="Unity in the Community Nonprofit">
+          <div class="card-body">
+            <p>Operations Manager at Unity in the Community Nonprofit, supporting strategic operations across community-focused programs.</p>
+            <ul class="card-list">
+              <li><i class="fa-solid fa-circle-check"></i> Directed strategic operations supporting education, healthcare, housing, and veteran services.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Led grant proposal development and project implementation for community initiatives.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Coordinated multidisciplinary teams across nonprofit programs.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Managed stakeholder engagement, digital communications, and organizational planning.</li>
+            </ul>
+            <div class="tag-container">
+              <span class="tag">Operations Management</span>
+              <span class="tag">Grant Development</span>
+              <span class="tag">Stakeholder Engagement</span>
+              <span class="tag">Community Programs</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" data-index="2">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-chalkboard-user"></i> 2024 – Present</span>
+          <h2><i class="fa-solid fa-book-open-reader"></i> Academic Appointment & Pedagogy</h2>
+          <h4>Saint Louis University, Baguio City</h4>
+          <img class="card-image" src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Engineering Classroom">
+          <div class="card-body">
+            <p>University Instructor delivering outcomes-based engineering instruction, developing course syllabi, and integrating Artificial Intelligence research tools into classroom instruction.</p>
+            <ul class="card-list">
+              <li><i class="fa-solid fa-circle-check"></i> Courses Taught: Renewable Energy Technologies, Chemical Engineering Laboratory, Engineering Chemistry</li>
+              <li><i class="fa-solid fa-circle-check"></i> Integrated project-based learning and Artificial Intelligence learning tools</li>
+              <li><i class="fa-solid fa-circle-check"></i> Mentored undergraduate engineering design and research projects</li>
+            </ul>
+            <div class="tag-container">
+              <span class="tag">Renewable Energy</span>
+              <span class="tag">Engineering Pedagogy</span>
+              <span class="tag">AI Workflows</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" data-index="3">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-diagram-project"></i> 2026</span>
+          <h2><i class="fa-solid fa-network-wired"></i> Master of Engineering in Industrial Engineering</h2>
+          <h4>Mapúa University</h4>
+          <img class="card-image" src="https://drive.google.com/thumbnail?id=1ygOPEpeDazQPTwpjCG8WQzeUIb8N4vU_&sz=w1200" alt="Mapúa University Industrial Engineering">
+          <div class="card-body">
+            <p>Completed Master of Engineering in Industrial Engineering, specializing in supply chain optimization, operations research, and circular systems.</p>
+            <ul class="card-list">
+              <li><i class="fa-solid fa-circle-check"></i> Focus: Supply Chain Optimization, Operations Research, Sustainability</li>
+              <li><i class="fa-solid fa-circle-check"></i> Formulated mathematical optimization models for green logistics</li>
+              <li><i class="fa-solid fa-circle-check"></i> Systems optimization applied to environmental engineering</li>
+            </ul>
+            <div class="tag-container">
+              <span class="tag">Operations Research</span>
+              <span class="tag">Supply Chain Optimization</span>
+              <span class="tag">Circular Systems</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" data-index="4">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-map-location-dot"></i> Geographic Information Systems Research</span>
+          <h2><i class="fa-solid fa-route"></i> Spatial Intelligence & Green Supply Chains</h2>
+          <h4>Graduate Research at Mapúa University</h4>
+          <img class="card-image" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=80" alt="GIS Mapping and Satellite Data">
+          <div class="card-body">
+            <p>Pioneered Geographic Information Systems spatial modeling and transportation optimization algorithms to mitigate agricultural postharvest losses and lower transportation carbon footprints.</p>
+            <ul class="card-list">
+              <li><i class="fa-solid fa-circle-check"></i> Geographic Information Systems Assessment of Postharvest Losses in Strawberry Supply Chain</li>
+              <li><i class="fa-solid fa-circle-check"></i> Spatial Intelligence for Sustainability: Green Logistics Transportation Modeling</li>
+              <li><i class="fa-solid fa-circle-check"></i> Decision support frameworks for regional distribution</li>
+            </ul>
+            <div class="tag-container">
+              <span class="tag">GIS Spatial Modeling</span>
+              <span class="tag">Green Logistics</span>
+              <span class="tag">Postharvest Mitigation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" data-index="5">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-file-contract"></i> Research Outputs</span>
+          <h2><i class="fa-solid fa-scroll"></i> Paper Presentations and Publications</h2>
+          <h4>Peer-Reviewed Articles & Conference Proceedings</h4>
+          <div class="card-body">
+            
+            <div class="pub-item">
+              <span style="font-size: 0.72rem; font-weight:800; background:#DC2626; color:#FFF; padding:2px 6px; border-radius:3px;">PUBLISHED (Scopus)</span>
+              <h5 style="margin-top:5px;">From Farm to Fork: Optimizing the Mushroom Supply Chain with Blockchain Technology for Vegan Products in Cauayan City and Nueva Ecija, Philippines</h5>
+              <a class="pub-link" href="https://dl.acm.org/doi/epdf/10.1145/3789418.3789442" target="_blank">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i> Read PDF Article (ACM Digital Library)
+              </a>
+            </div>
+
+            <div class="pub-item">
+              <span style="font-size: 0.72rem; font-weight:800; background:#D97706; color:#FFF; padding:2px 6px; border-radius:3px;">PENDING PUBLICATION</span>
+              <h5 style="margin-top:5px;">Comparative Fidelity Assessment of Generative Artificial Intelligence Platforms in Engineering Interpretation: A Python-Based Validation Framework Using Numerical, Spatial, Classification, and Consistency Metrics</h5>
+            </div>
+
+            <div class="pub-item">
+              <span style="font-size: 0.72rem; font-weight:800; background:#D97706; color:#FFF; padding:2px 6px; border-radius:3px;">PENDING PUBLICATION</span>
+              <h5 style="margin-top:5px;">Spatial Intelligence for Sustainability: A Green Supply Chain Analysis of Strawberries Using GIS and Transportation Modeling</h5>
+            </div>
+
+            <div class="pub-item">
+              <span style="font-size: 0.72rem; font-weight:800; background:#2563EB; color:#FFF; padding:2px 6px; border-radius:3px;">UNDER REVIEW</span>
+              <h5 style="margin-top:5px;">A Systematic Review of Nano-Zeolite Applications in Municipal Wastewater Treatment: Evidence Synthesis and Development of the Municipal Nano-Zeolite Applicability Framework (MNAF)</h5>
+            </div>
+
+            <div class="pub-item">
+              <span style="font-size:0.72rem;font-weight:800;background:#2563EB;color:#FFF;padding:2px 6px;border-radius:3px;">CASE STUDY</span>
+              <h5 style="margin-top:5px;">Case Study: EV Batteries in the Philippines: A Case Study on Economic Feasibility, Climate Performance, Grid Sustainability, and Policy Readiness</h5>
+              <p>Engineering case study examining economic feasibility, climate performance, grid sustainability, and policy readiness in the Philippine EV battery context.</p>
+              <a class="pub-link" href="https://docs.google.com/document/d/1sOJ3cbyCneXvDBoWuKnusd6AQ2g6gvH9f85fd3qC4QU/edit?tab=t.0" target="_blank" rel="noopener"><i class="fa-solid fa-arrow-up-right-from-square"></i> View Case Study</a>
+            </div>
+
+            <div class="tag-container">
+              <span class="tag">Scopus Published</span>
+              <span class="tag">Generative AI Validation</span>
+              <span class="tag">Nano-Zeolite Wastewater</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" data-index="6">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-compass-drafting"></i> Research Interests</span>
+          <h2><i class="fa-solid fa-microscope"></i> Research Interests</h2>
+          <h4>Environmental Engineering • Industrial Engineering • Sustainable Systems</h4>
+          <div class="card-body">
+            <p>My research integrates Chemical Engineering and Industrial Engineering through systems diagnosis, optimization, evidence synthesis, and targeted environmental technology validation. The central objective is to improve municipal wastewater and sustainable resource systems before relying on major capital expansion, particularly in resource-constrained and topographically challenging cities.</p>
+            <table class="research-direction-table">
+              <tbody>
+                <tr><td><strong>Urban Wastewater Systems</strong></td><td>Diagnose system-wide bottlenecks across generation, collection, conveyance, treatment, sludge, receiving waters, and climate resilience using quantitative KPIs and multi-objective optimization.</td></tr>
+                <tr><td><strong>Green Supply Chains & Circular Economy</strong></td><td>Apply GIS, operations research, Life Cycle Thinking, and process optimization to sustainable logistics, resource recovery, water reuse, and sludge management.</td></tr>
+                <tr><td><strong>Nano-Enabled Environmental Technologies</strong></td><td>Develop targeted nano-zeolite and related treatment interventions only after quantitative diagnosis identifies specific pollutant or process bottlenecks, followed by bench-to-pilot validation.</td></tr>
+                <tr><td><strong>Evidence Synthesis & AI-Assisted Research</strong></td><td>Use PRISMA-compliant systematic reviews, bibliometric mapping, reproducible data workflows, and Generative AI-assisted research methods to strengthen evidence-based engineering.</td></tr>
+                <tr><td><strong>Governance & SDG Alignment</strong></td><td>Translate engineering analysis into decision-support frameworks that incorporate regulatory compliance, procurement, institutional coordination, and SDGs 6, 9, 11, 12, and 13.</td></tr>
+              </tbody>
+            </table>
+            <p><strong>Research Chain:</strong> Diagnose → Quantify → Explain → Prioritize → Optimize → Intervene → Validate → Generalize.</p>
+            <p><strong>Long-Term Direction:</strong> Develop transferable decision-support frameworks for resilient environmental infrastructure in mountainous and topographically constrained cities across South and Southeast Asia, supported by competitive research grants and an interdisciplinary engineering research laboratory.</p>
+            <div class="tag-container"><span class="tag">Wastewater Systems</span><span class="tag">Optimization</span><span class="tag">Green Supply Chains</span><span class="tag">Nano-Zeolite</span><span class="tag">GIS</span><span class="tag">AI in Engineering</span></div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="section-block" data-index="7">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-people-group"></i> 2018 – 2023 • Public Service</span>
+          <h2><i class="fa-solid fa-landmark"></i> Sangguniang Kabataan Chairperson</h2>
+          <h4>Youth Governance • Health • Education • Sports • Community Development</h4>
+          <img class="card-image" src="https://drive.google.com/thumbnail?id=1cUz63IqFLeFGQlU9reVS6BjdebCShg-S&sz=w1200" alt="Sangguniang Kabataan public service">
+          <div class="card-body">
+            <p>Served as Sangguniang Kabataan (SK) Chairperson from 2018–2023, pioneering and implementing community programs focused on <strong>health, education, and sports</strong>, while carrying out local youth governance and public-service responsibilities.</p>
+            <ul class="card-list">
+              <li><i class="fa-solid fa-circle-check"></i> Pioneered community initiatives in Health, Education, and Sports.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Led youth-centered programs, coordination, implementation, and community engagement.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Received the <strong>Best SDG Implementer Award (2023)</strong>.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Served as <strong>World Literacy Foundation Youth Ambassador (2022)</strong>.</li>
+              <li><i class="fa-solid fa-circle-check"></i> Developed practical public-service experience in local governance, stakeholder coordination, and program delivery.</li>
+            </ul>
+            <div class="tag-container"><span class="tag">SK Chairperson</span><span class="tag">Public Service</span><span class="tag">Health</span><span class="tag">Education</span><span class="tag">Sports</span><span class="tag">SDG Implementation</span></div>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="section-block" data-index="8">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-seedling"></i> Recent Community Projects</span>
+          <h2><i class="fa-solid fa-people-arrows"></i> Recent Community Projects</h2>
+          <h4>Engage PH • Community Innovation • Public Participation</h4>
+          <p class="engage-us"><a href="https://www.facebook.com/engagephnetwork" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i> ENGAGE WITH US!</a></p>
+          <div class="card-body">
+            <div class="community-project"><img class="card-image" src="https://drive.google.com/thumbnail?id=1PMJ6Smg4PQIzF31MZs7DqxBl4pFGlzzc&sz=w1200" alt="Project ATOM youth science outreach"><div><span class="project-number">01</span><h3>Project ATOM</h3><p><strong>Activating Tomorrow’s Outreach & Minds • #YouthInSTEM</strong></p><p>A youth STEM outreach program with Marabulig Dos E/S introducing learners to Nuclear Chemistry, real-world applications, and radiation safety through puzzles, atomic-concept challenges, and a crafted online laboratory.</p><p>The project concluded through the support of sponsors, partners, and stakeholders of Engage PH.</p></div></div>
+
+            <div class="community-project"><img class="card-image" src="https://drive.google.com/thumbnail?id=1Cr3CeJBnji8KRfsu6CG_Ho-TOC0RiWz8&sz=w1200" alt="Project DAMPALANG barangay digital monitoring"><div><span class="project-number">02</span><h3>Project DAMPALANG</h3><p><strong>A Smarter Barangay Starts with Better Data.</strong></p><p>A pioneer Engage PH program with the Barangay Health Center of Barangay Nagrumbuan. Project DAMPALANG — <em>Digitalized Assessment and Monitoring for Public, Land, and Neighborhood Governance</em> — connects people, health, environment, and governance through one integrated barangay monitoring system.</p><p>The project improves BHW capacity to digitalize reports and empowers citizens through a <strong>live Community Health and Eco Status dashboard</strong>.</p></div></div>
+
+            <div class="community-project"><img class="card-image" src="https://drive.google.com/thumbnail?id=12_iC-UjBlC4z-gljxkZkyqfIKRyWW12U&sz=w1200" alt="Project BULA community soapmaking seminar"><div><span class="project-number">03</span><h3>Project BULA</h3><p><strong>Cauayan City • Engage Pilipinas Network</strong></p><p>A community-based soapmaking seminar with 20 participants, designed to create accessible livelihood opportunities for women and youth through hands-on training in soapmaking, formulation, and basic product development.</p><p>Supported by Atty. Cha and JCI Cauayan Bamboo, with Phase Two planned as the <strong>Bamboo Charcoal Soap Series</strong> to strengthen local economic participation and community resilience.</p></div></div>
+            <div class="engage-cta"><a href="https://www.facebook.com/engagephnetwork" target="_blank" rel="noopener"><i class="fa-brands fa-facebook"></i><span><strong>ENGAGE WITH US!</strong><small>Explore more community initiatives through Engage PH.</small></span><i class="fa-solid fa-arrow-right"></i></a></div>
+          </div>
+        </div>
+      
+
+
+      </section>
+
+<section class="section-block" data-index="9">
+        <div class="content-card">
+          <span class="card-badge"><i class="fa-solid fa-trophy"></i> Recognition & Public Service</span>
+          <h2><i class="fa-solid fa-award"></i> Honors, Awards & Leadership</h2>
+          <h4>Academic Excellence, Public Service & Community Leadership</h4>
+          <div class="card-body">
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-trophy"></i> Best Paper Presentation Award — MSIE 2026</h5>
+              <p>International Conference on Managerial Science and Industrial Engineering, Krabi, Thailand (2026)</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-award"></i> Best Sustainable Development Goals Implementer Award</h5>
+              <p>Recognition for outstanding execution of community-based sustainability programs (2023).</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-graduation-cap"></i> Dean's List Awardee</h5>
+              <p>Academic excellence throughout the Bachelor of Science in Chemical Engineering degree (2018–2022).</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-star"></i> Ten Most Outstanding Kabataang Cauayeno</h5>
+              <p>Recognized for youth leadership and community impact (2018, 2022).</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-medal"></i> Junior Chamber International Youth Leadership Excellence Awards</h5>
+              <p>Three-time recipient (2015, 2018, 2021).</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-earth-americas"></i> World Literacy Foundation Youth Ambassador</h5>
+              <p>Recognized for youth literacy advocacy and community engagement (2022).</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-people-roof"></i> Sangguniang Kabataan Chairperson</h5>
+              <p>Public Service Leadership — community governance, youth development, program implementation, stakeholder coordination, and local public service.</p>
+            </div>
+
+            <div class="pub-item">
+              <h5><i class="fa-solid fa-hands-holding-circle"></i> Nonprofit Public Service & Community Leadership</h5>
+              <p>Leadership and program implementation experience through Unity in the Community Nonprofit, supporting community development, education, sustainability, and public-service-oriented initiatives.</p>
+            </div>
+
+            <div class="tag-container">
+              <span class="tag">MSIE 2026 Best Paper</span>
+              <span class="tag">SDG Implementer</span>
+              <span class="tag">Youth Leadership</span>
+              <span class="tag">SK Chairperson</span>
+              <span class="tag">Public Service</span>
+              <span class="tag">Nonprofit Leadership</span>
+            </div>
+          </div>
+        </div>
+      
+
+    
+      </section>
+</main>
+  </div>
+
+  <section class="sdg-section">
+    <div class="sdg-display-box" id="sdgBox">
+      <i class="fa-solid fa-hand-pointer"></i> Select or hover over a Sustainable Development Goal brick below
+    </div>
+    
+    <div class="sdg-brick-row">
+      <div class="sdg-brick" style="background: #E5243B;" data-sdg="SDG 1: No Poverty">1</div>
+      <div class="sdg-brick" style="background: #DDA63A;" data-sdg="SDG 2: Zero Hunger">2</div>
+      <div class="sdg-brick" style="background: #4C9F38;" data-sdg="SDG 3: Good Health & Well-Being">3</div>
+      <div class="sdg-brick" style="background: #C5192D;" data-sdg="SDG 4: Quality Education">4</div>
+      <div class="sdg-brick" style="background: #FF3A21;" data-sdg="SDG 5: Gender Equality">5</div>
+      <div class="sdg-brick" style="background: #26BDE2;" data-sdg="SDG 6: Clean Water & Sanitation">6</div>
+      <div class="sdg-brick" style="background: #FCC30B;" data-sdg="SDG 7: Affordable & Clean Energy">7</div>
+      <div class="sdg-brick" style="background: #A21942;" data-sdg="SDG 8: Decent Work & Economic Growth">8</div>
+      <div class="sdg-brick" style="background: #FD6925;" data-sdg="SDG 9: Industry, Innovation & Infrastructure">9</div>
+      <div class="sdg-brick" style="background: #DD1367;" data-sdg="SDG 10: Reduced Inequalities">10</div>
+      <div class="sdg-brick" style="background: #FD9D24;" data-sdg="SDG 11: Sustainable Cities & Communities">11</div>
+      <div class="sdg-brick" style="background: #BF8B2E;" data-sdg="SDG 12: Responsible Consumption & Production">12</div>
+      <div class="sdg-brick" style="background: #3F7E44;" data-sdg="SDG 13: Climate Action">13</div>
+      <div class="sdg-brick" style="background: #0A97D9;" data-sdg="SDG 14: Life Below Water">14</div>
+      <div class="sdg-brick" style="background: #56C02B;" data-sdg="SDG 15: Life on Land">15</div>
+      <div class="sdg-brick" style="background: #00689D;" data-sdg="SDG 16: Peace, Justice & Strong Institutions">16</div>
+      <div class="sdg-brick" style="background: #19486A;" data-sdg="SDG 17: Partnerships for the Goals">17</div>
+    </div>
+  
+
+  <footer>
+    <p>&copy; 2026 Bill Llonard Resurreccion, MEP-IE, RChE | Academic & Environmental Engineering Portfolio</p>
+    <p>Contact: <a href="mailto:resurreccion948@gmail.com">resurreccion948@gmail.com</a> | Isabela, Philippines</p>
+  </footer>
+
+  <script>
+    // 10 Vertical Node Sections
+    const sectionsData = [
+      { label: "Chemical Engineering", color: "#3F7E44" },
+      { label: "Nonprofit Leadership", color: "#E52482" },
+      { label: "Saint Louis University Instructor", color: "#DDA63A" },
+      { label: "MEP - Industrial Engineering", color: "#4C9F38" },
+      { label: "GIS & Logistics", color: "#C5192D" },
+      { label: "Paper Presentations & Publications", color: "#FF3A21" },
+      { label: "Research Interests", color: "#FD9D24" },
+      { label: "SK Chairperson • Public Service", color: "#19486A" },
+      { label: "Recent Community Projects", color: "#26BDE2" },
+      { label: "Recognition & Public Service", color: "#BF8B2E" }
+    ];
+
+    const nodeContainer = document.getElementById('nodeTimeline');
+
+    // Render Vertical Point / Node Items
+    function initNodeTimeline() {
+      sectionsData.forEach((item, i) => {
+        const nodeEl = document.createElement('div');
+        nodeEl.className = 'node-item';
+        nodeEl.dataset.index = i;
+
+        // Colored Node Dot
+        const dot = document.createElement('div');
+        dot.className = 'node-dot';
+        dot.style.backgroundColor = item.color;
+
+        // Label Pill
+        const label = document.createElement('span');
+        label.className = 'node-label';
+        label.innerText = item.label;
+        label.style.backgroundColor = item.color;
+
+        nodeEl.appendChild(dot);
+        nodeEl.appendChild(label);
+
+        // Click to Scroll
+        nodeEl.addEventListener('click', () => {
+          const targetSection = document.querySelectorAll('.section-block')[i];
+          if (targetSection) {
+            targetSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          }
+        });
+
+        nodeContainer.appendChild(nodeEl);
+      });
+      setActiveNode(0);
+    }
+
+    // Set Active Node and Apply Zoom
+    function setActiveNode(activeIndex) {
+      const nodes = nodeContainer.querySelectorAll('.node-item');
+      nodes.forEach((node, i) => {
+        if (i === activeIndex) {
+          node.classList.add('active');
+        } else {
+          node.classList.remove('active');
+        }
+      });
+    }
+
+    // Intersection Observer to Sync Active Scroll Position
+    const sections = document.querySelectorAll('.section-block');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          sections.forEach(s => s.classList.remove('active'));
+          entry.target.classList.add('active');
+          const idx = parseInt(entry.target.getAttribute('data-index'));
+          setActiveNode(idx);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    sections.forEach(section => observer.observe(section));
+
+    const profilePhoto = document.querySelector('.profile-photo');
+    if (profilePhoto) {
+      profilePhoto.addEventListener('error', () => {
+        profilePhoto.classList.add('profile-photo-error');
+        profilePhoto.alt = 'Profile photo unavailable — check Google Drive sharing permissions.';
+      });
+    }
+
+    // Interactive SDG Brick Titles Display Box
+    const sdgBox = document.getElementById('sdgBox');
+    const sdgBricks = document.querySelectorAll('.sdg-brick');
+
+    sdgBricks.forEach(brick => {
+      const title = brick.getAttribute('data-sdg');
+      const bg = brick.style.background;
+
+      const showSDG = () => {
+        sdgBox.innerText = title;
+        sdgBox.style.borderColor = bg;
+        sdgBox.style.color = bg;
+        sdgBox.style.background = '#FFFFFF';
+      };
+
+      brick.addEventListener('mouseenter', showSDG);
+      brick.addEventListener('click', showSDG);
+    });
+
+    initNodeTimeline();
+  </script>
+</body>
+</html>
